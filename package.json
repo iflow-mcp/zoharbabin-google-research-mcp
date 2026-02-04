@@ -1,5 +1,5 @@
 {
-  "name": "google-researcher-mcp",
+  "name": "@iflow-mcp/zoharbabin-google-research-mcp",
   "version": "1.2.1",
   "description": "An MCP server providing Google Search, web scraping, and Gemini AI analysis tools to empower AI assistants with research capabilities.",
   "author": {
@@ -89,5 +89,8 @@
     "ts-jest": "^29.3.2",
     "ts-node-dev": "^2.0.0",
     "tsx": "^4.19.2"
+  },
+  "bin": {
+    "iflow-mcp-zoharbabin-google-research-mcp": "dist/server.js"
   }
 }
